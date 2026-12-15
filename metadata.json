@@ -1,0 +1,6 @@
+{
+  "name": "Runner C Unit A7: Getting Around",
+  "description": "Interactive classroom learning media and educational games for English Academy Runner C Unit A Lesson 7: Getting Around.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
